@@ -1,0 +1,721 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\titleformat{\chapter}
+{\Huge\bfseries\color{black!50!blue}}
+{\thechapter}{1em}{}
+
+\titleformat{\section}
+{\Large\bfseries\color{blue!70!black}}
+{\thesection}{1em}{}
+\usepackage{ragged2e}
+\usepackage{tocloft}
+\usepackage{setspace}
+
+\usepackage{tikz}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\onehalfspacing
+
+\begin{titlepage}
+\centering
+
+% University information
+
+\textbf{People's Democratic Republic of Algeria}\\[0.5cm]
+
+\textbf{Ministry of Higher Education and Scientific Research}\\
+[0.5cm]
+
+
+\textbf{Université des Sciences et de la Technologie Houari
+Boumediene}\\[0.5cm]
+
+\textbf{Faculty of Computer Science}
+
+\vspace{0.3cm}
+
+% University logo
+
+\includegraphics[width=3.5cm]{logo.png}
+
+\vspace{2cm}
+
+% Blue title box
+
+\colorbox{blue!15}{
+\begin{minipage}{0.82\textwidth}
+\centering
+
+\vspace{0.5cm}
+
+{\large\bfseries\textcolor{blue!70!}{Final Project - TIC}}
+
+\vspace{0.3cm}
+
+{\Large\bfseries\textcolor{black!80!blue!}{Information and 
+Communication}}
+
+\vspace{0.2cm}
+
+{\Large\bfseries\textcolor{black!80!blue!}{Technologies}}
+
+\vspace{0.4cm}
+
+{\small Google services, Microsoft tools, Git and GitHub}
+
+\vspace{0.5cm}
+
+\end{minipage}}
+
+\vspace{2.5cm}
+
+% Group members
+
+\textbf{\underline{Group members:}}
+
+\vspace{0.5cm}
+
+\begin{itemize}[leftmargin=7cm]
+\item Riham Arabi
+\item Yasser Lettoune
+\item Aissa Djaber
+\end{itemize}
+
+\vfill
+
+\textbf{Academic Year 2026 / 2027}
+
+\end{titlepage}
+
+\newpage
+\renewcommand{\contentsname}{\underline{Table of Contents:}}
+\large
+\tableofcontents
+\newpage
+
+\chapter{\underline{Introduction}}
+
+\justifying
+
+Information and Communication Technologies (ICT, in French TIC)
+are the set of tools and techniques used to create, store, process 
+and exchange information. They combine computing, 
+telecommunications and audiovisual media. Today they are present 
+in education, health, business, administration and everyday life.
+This report presents the basic concepts of ICT and then studies
+widely used technologies related to it: Google services, Microsoft
+tools, Git, GitHub and document preparation tools. It ends with 
+security, ethics and future trends.
+
+\section*{\underline{Objectives}}
+
+The main objectives of this project are:
+
+\begin{itemize}
+    \item Understand what ICT is and what it is made of.
+    \item Discover the main collaborative and office tools.
+    \item Learn the basics of version control with Git and GitHub.
+    \item Become aware of security and ethical issues.
+\end{itemize}
+
+\section*{\underline{Why ICT Matters to Students}}
+
+A student uses ICT to search for documents, write reports, analyse
+
+data, present results and work in a team, often remotely.
+
+Mastering these tools saves time and improves the quality of work.
+
+It is also a skill that employers expect in almost every field.
+
+\chapter{\underline{Fundamentals of ICT}}
+
+\section*{\underline{Main Components}}
+
+An information system relies on hardware (computers, phones, 
+servers), software (operating systems and applications), networks 
+that connect devices, data, and the people who use them.
+
+\begin{figure}[H]
+\centering
+
+\begin{tikzpicture}[scale=0.8, transform shape,
+    component/.style={
+        circle,
+        minimum width=2.4cm,
+        minimum height=2.4cm,
+        text width=2cm,
+        align=center,
+        font=\large\bfseries,
+        draw=none,
+        inner sep=2pt
+    }
+]
+
+% Six equal circles
+\node[component,fill=blue!20] at (0,2.3) {Services};
+
+\node[component,fill=gray!25] at (-2.3,1) {Hardware};
+
+\node[component,fill=yellow!30] at (2.3,1) {People};
+
+\node[component,fill=orange!25] at (-2.3,-1.3) {Software};
+
+\node[component,fill=blue!20] at (2.3,-1.3) {Data};
+
+\node[component,fill=green!25] at (0,-2.5) {Networks};
+
+% Center
+\node[
+    circle,
+    minimum size=1.8cm,
+    fill=orange!20,
+    draw=none,
+    font=\LARGE\bfseries
+] at (0,0) {ICT};
+
+\end{tikzpicture}
+
+\caption{Main components of ICT}
+\end{figure}
+
+\small Figure 1: Main components of ICT
+
+\vspace{0.3cm}
+
+\section*{\underline{A Short History}}
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabular}{|p{2cm}|p{7cm}|p{6cm}|}
+\hline
+\textbf{Period} & \textbf{Milestone} & \textbf{Impact} \\
+\hline
+1940s & First electronic computers & Automatic calculation \\
+\hline
+1969 & ARPANET & Beginning of the Internet \\
+\hline
+1970s & Microprocessors spread & Personal computers became 
+possible \\
+\hline
+1989--1991 & World Wide Web & Easy access to information \\
+\hline
+2007 & Modern smartphones & Mobile Internet \\
+\hline
+2010s & Artificial intelligence and cloud computing & New ways to
+process and store data \\
+\hline
+\end{tabular}
+
+\end{center}
+
+\chapter{\underline{Networks and the Internet}}
+
+A computer network is a group of devices that exchange data
+using common rules called protocols. The Internet is a
+worldwide network of networks based on the TCP/IP protocol
+family. The Web is one of the services that run on the Internet.
+
+\begin{table}[h]
+\centering
+\caption{Types of networks}
+\begin{tabular}{|c|p{5cm}|p{7cm}|}
+\hline
+\textbf{Type} & \textbf{Coverage} & \textbf{Example} \\
+\hline
+PAN & A few meters & Bluetooth headset \\
+\hline
+LAN & A building & University laboratory \\
+\hline
+MAN & A city & Metro network, several campuses \\
+\hline
+WAN & Countries, continents & The Internet \\
+\hline
+\end{tabular}
+\end{table}
+
+\section*{\underline{How a web page is delivered}}
+
+The browser asks a DNS server for the IP address that
+matches the domain name. It then sends an HTTP or HTTPS
+request to the web server, which returns the files that
+the browser displays.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\node[draw, fill=orange!40, rounded corners,
+minimum width=2cm, minimum height=1cm]
+(a) at (0,0) {The Browser};
+
+\node[draw, fill=red!25, rounded corners,
+minimum width=2cm, minimum height=1cm]
+(b) at (3,0) {DNS Server};
+
+\node[draw, fill=blue!25, rounded corners,
+minimum width=2cm, minimum height=1cm]
+(c) at (6,0) {Web Server};
+
+\node[draw, fill=gray!30, rounded corners,
+minimum width=2cm, minimum height=1cm]
+(d) at (9,0) {Web Page};
+
+\draw[->,thick] (a)--(b);
+\draw[->,thick] (b)--(c);
+\draw[->,thick] (c)--(d);
+\end{tikzpicture}
+\caption{From a web address to a web page}
+\end{figure}
+
+\section*{\underline{Common Internet protocols}}
+
+\begin{table}[H]
+\centering
+\caption{Common Internet protocols}
+\begin{tabular}{|c|p{9cm}|}
+\hline
+\textbf{Protocol} & \textbf{Function} \\
+\hline
+HTTP / HTTPS & Transfer web pages (HTTPS is encrypted). \\
+\hline
+SMTP & Sending emails. \\
+\hline
+IMAP / POP3 & Receiving emails. \\
+\hline
+FTP & File transfer. \\
+\hline
+DNS & Translates domain names into IP addresses. \\
+\hline
+\end{tabular}
+\end{table}
+
+\chapter{\underline{Google Services}}
+\large
+
+Google offers online services accessible with a single
+account. Because they run in the cloud, files are available
+from any connected device and several people can work on
+them at the same time.
+
+\vspace{0.3cm}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\node[circle,fill=orange!30,minimum size=2.5cm,
+align=center] at (0,0) {\Large Google\\Account};
+
+\node[circle,fill=red!25,minimum size=1.5cm]
+at (0,1.8) {Gmail};
+
+\node[circle,fill=blue!20,minimum size=1.5cm]
+at (1.8,0.9) {Drive};
+
+\node[circle,fill=orange!25,minimum size=1.5cm]
+at (1.8,-0.9) {Forms};
+
+\node[circle,fill=green!20,minimum size=1.5cm]
+at (0,-1.8) {Calendar};
+
+\node[circle,fill=gray!30,minimum size=1.5cm]
+at (-1.8,-0.9) {Meet};
+
+\node[circle,fill=blue!15,minimum size=1.5cm,
+align=center] at (-1.8,0.9) {Docs /\\Sheets};
+\end{tikzpicture}
+\caption{Some services linked to a Google account}
+\end{figure}
+
+\vspace{-0.2cm}
+
+\begin{table}[H]
+\centering
+\caption{Main Google services}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{|p{2.5cm}|p{6cm}|p{6cm}|}
+\hline
+\textbf{Service} & \textbf{Function} & \textbf{Solution} \\
+\hline
+Gmail & Email & Contacting teachers \\
+\hline
+Drive & Cloud storage & Sharing project files \\
+\hline
+Docs & Word processing & Writing together \\
+\hline
+Sheets & Spreadsheet & Analyzing data \\
+\hline
+Slides & Presetations & Preparing a talk \\
+\hline
+Meet & Video conferencing & Team meetings \\
+\hline
+Forms & Surveys and quizzes & Collecting answers \\
+\hline
+Classroom & Course management & Receiving assignements \\
+\hline
+\end{tabular}
+\end{table}
+\normalsize
+
+\newpage
+\section*{\underline{Good practice} }
+Share files only with the people who need them, choose the right 
+permission (viewer, commenter or editor) and turn on two-step 
+verification.
+\begingroup
+\let\clearpage\relax
+\let\cleardoublepage\relax
+
+
+\chapter{\underline{Microsoft Tools}}
+\begin{spacing}{1.5}
+\large
+Microsoft 365 is a suite of office and collaboration
+applications. It can be used on a computer, on mobile
+devices and, for many applications, in a web browser.
+\end{spacing}
+\vspace{0.5cm}
+
+\begin{figure}[htbp]
+\centering
+
+\begin{tikzpicture}[
+    scale=1.15,
+    every node/.style={
+        circle,
+        minimum size=2.1cm,
+        text=white,
+        font=\small\bfseries,
+        align=center,
+        inner sep=3pt
+    }
+]
+
+% Central circle - larger
+\node[
+    circle,
+    minimum size=3.2cm,
+    fill=red!75,
+    font=\Large\bfseries,
+    text=white
+] (center) at (0,0) {Microsoft\\365};
+
+% Six equal surrounding circles
+\node[fill=red!55] at (0,3) {Word};
+
+\node[fill=orange!75] at (2.8,1.5) {Excel};
+
+\node[fill=orange!60] at (2.8,-1.5) {PowerPoint};
+
+\node[fill=orange!50] at (0,-3) {Teams};
+
+\node[fill=red!50] at (-2.8,-1.5) {Outlook};
+
+\node[fill=red!40] at (-2.8,1.5) {OneDrive};
+
+\end{tikzpicture}
+
+\caption{Main Microsoft 365 tools}
+\end{figure}
+\normalsize 
+\endgroup
+\newpage
+
+\small
+\setstretch{1.3}
+
+\begin{table}[H]
+\centering
+\caption{Microsoft tools and their uses}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|p{2.5cm}|p{5cm}|p{8cm}|}
+\hline
+\textbf{Tool} & \textbf{Main Use} & \textbf{Features} \\
+\hline
+Word & Documents & Styles, table of contents, references \\
+\hline
+Excel & Spreadsheets & Formulas, charts, pivot tables \\
+\hline
+PowerPoint & Presentations & Themes, animations \\
+\hline
+Outlook & Email and agenda & Mail rules, meetings \\
+\hline
+Teams & Collaboration & Chat, calls, shared files \\
+\hline
+OneDrive & Cloud storage & Synchronization and sharing \\
+\hline
+\end{tabular}
+\end{table}
+
+\vspace{0.4cm}
+\section*{\underline{Example: an Excel Formula}}
+A formula can apply a discount automatically. With the
+total in cell D2, this gives 10\% from 1000, 5\% from
+100 and nothing below:
+\begin{center}
+\large
+\texttt{=IF(D2>=1000,10\%,IF(D2>=100,5\%,0\%))}
+\end{center}
+
+\vspace{0.3cm}
+\begingroup
+\let\clearpage\relax
+\let\cleardoublepage\relax
+
+\chapter{\underline{Git and GitHub}}
+\begin{spacing}{1.5}
+\large
+Git is a free, open-source, distributed version control
+system created by Linus Torvalds in 2005. It records the
+history of a project so that earlier versions can be
+recovered. GitHub is an online platform that hosts Git
+repositories and helps teams collaborate.
+\end{spacing}
+\vspace{0.5cm}
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+box/.style={
+rectangle,
+rounded corners,
+minimum width=2.5cm,
+minimum height=1.2cm,
+text=white,
+font=\small\bfseries,
+align=center
+}
+]
+\node[box,fill=orange!70] (a) at (0,0) {Working\\Directory};
+\node[box,fill=red!45] (b) at (3.2,0) {Staging\\Area};
+\node[box,fill=purple!45] (c) at (6.4,0) {Local\\Repository};
+\node[box,fill=blue!55] (d) at (9.6,0) {GitHub\\(Remote)};
+\draw[->,thick,orange] (a)--(b);
+\draw[->,thick,red] (b)--(c);
+\draw[->,thick,purple] (c)--(d);
+\end{tikzpicture}
+\caption{The Git workflow}
+\end{figure}
+\normalsize
+
+\endgroup
+
+\section*{\underline{Essential Commands}}
+
+\begin{table}[H]
+\small
+\centering
+\caption{Basic Git commands}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|p{7cm}|p{7cm}|}
+\hline
+\textbf{Command} & \textbf{Role} \\
+\hline
+\texttt{git init} & Create a repository \\
+\hline
+\texttt{git clone <url>} & Copy a remote repository \\
+\hline
+\texttt{git status} & Show the state of files \\
+\hline
+\texttt{git add <file>} & Add changes to the staging area \\
+\hline
+\texttt{git commit -m "msg"} & Save a version \\
+\hline
+\texttt{git pull} & Get and merge remote changes \\
+\hline
+\texttt{git push} & Send commits to GitHub \\
+\hline
+\texttt{git branch} & List or create branches \\
+\hline
+\end{tabular}
+\end{table}
+
+\vspace{0cm}
+
+\section*{\underline{Teamwork Examples}}
+
+\begin{itemize}
+\item \texttt{git clone https://github.com/user/project.git}
+\item \texttt{cd project}
+\item \texttt{git add report.docx}
+\item \texttt{git commit -m "Add Word report"}
+\item \texttt{git pull}
+\item \texttt{git push}
+\end{itemize}
+
+Each member commits their own files, so the history
+shows who did what. A README file describes the
+project and lists the group members.
+
+\vspace{-2cm}
+
+\begingroup
+\let\clearpage\relax
+\let\cleardoublepage\relax
+
+\chapter{\underline{Document and Web Technologies}}
+
+\vspace{-1cm}
+
+\section*{\underline{LaTeX and Overleaf}}
+
+LaTeX is a document preparation system widely used
+in science. The author writes text with commands,
+and LaTeX produces a well-formatted document,
+handling numbering, references and mathematics.
+Overleaf is an online LaTeX editor that allows
+real-time collaboration.
+\endgroup
+\newpage
+
+\section*{\underline{HTML and CSS}}
+\large
+HTML describes the structure of a web page, while CSS
+controls its appearance: colours, fonts and layout.
+
+\vspace{0.3cm}
+
+\begin{center}
+\begin{minipage}{0.85\textwidth}
+\ttfamily
+\textless h1\textgreater ICT Report\textless /h1\textgreater
+
+\vspace{0.3cm}
+
+\textless p style="color: navy;"\textgreater
+Welcome
+\textless /p\textgreater
+\end{minipage}
+\end{center}
+
+\vspace{0.5cm}
+
+\section*{\underline{Comparison}}
+
+\begin{table}[H]
+\centering
+\caption{Word, LaTeX and HTML}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|p{2.7cm}|p{2.7cm}|p{2.7cm}|p{4cm}|}
+\hline
+\textbf{Criteria} & \textbf{Word} & \textbf{LaTeX} & 
+\textbf{HTML/CSS} \\
+\hline
+Editing & Visual & Code & Code \\
+\hline
+Main output & DOCX, PDF & PDF & Web pages \\
+\hline
+Mathematics & Good & Excellent & Needs extra tools \\
+\hline
+Learning & Easy & Harder & Moderate \\
+\hline
+\end{tabular}
+\end{table}
+
+\vspace{0.4cm}
+
+The best choice depends on the goal: Word for quick
+office documents, LaTeX for scientific reports and
+HTML/CSS for publishing on the Web.
+
+\newpage
+\chapter{\underline{Security, Ethics and Future Trends}}
+
+\vspace{-1cm}
+
+\section*{\underline{Main threats}}
+
+\begin{table}[H]
+\centering
+\caption{Threats and protection}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|p{3cm}|p{6cm}|p{6cm}|}
+\hline
+\textbf{Threat} & \textbf{Description} & \textbf{Protection} \\
+\hline
+Phishing & Fake messages that steal data &
+Check sender and links \\
+\hline
+Malware & Harmful software &
+Updates and antivirus \\
+\hline
+Weak passwords & Easy to guess &
+Long unique passwords, two-step verification \\
+\hline
+Data loss & Failure or deletion &
+Regular backups \\
+\hline
+\end{tabular}
+\end{table}
+
+\vspace{0.2cm}
+
+\section*{\underline{Ethics}}
+
+Users should respect privacy and copyright, cite their
+sources and check information before sharing it.
+The digital divide is also an important issue:
+not everyone has the same access to equipment,
+connection and training.
+
+\vspace{0.4cm}
+
+\section*{\underline{Future trends}}
+
+\begin{itemize}
+\item Artificial intelligence: assistance with writing,
+analysis and decisions.
+
+\item Cloud computing: resources available on demand.
+
+\item Internet of Things: connects everyday objects.
+
+\item 5G networks: faster mobile connections with lower delay.
+\end{itemize}
+
+\newpage
+
+\chapter{\underline{Conclusion}}
+\large
+
+ICT has changed the way people learn, work and communicate.
+Google services and Microsoft tools make document creation
+and teamwork easier, while Git and GitHub organize the
+history of a project. To benefit from these technologies,
+users must also protect their data and use information
+responsibly.
+
+\vspace{0.5cm}
+
+\section*{\underline{References}}
+
+\begin{itemize}
+\item Git documentation:
+\texttt{https://git-scm.com/doc}
+
+\item GitHub documentation:
+\texttt{https://docs.github.com}
+
+\item Google Workspace Learning Center:\\
+\texttt{https://support.google.com/a/users}
+
+\item Microsoft support:
+\texttt{https://support.microsoft.com}
+
+\item Overleaf documentation:
+\texttt{https://www.overleaf.com/learn}
+
+\item MDN Web Docs:
+\texttt{https://developer.mozilla.org}
+\end{itemize}
+\end{document}
