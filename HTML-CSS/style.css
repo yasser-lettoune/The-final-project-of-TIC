@@ -1,0 +1,240 @@
+body {
+  background-color: #dddddd;
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 19px;
+  line-height: 35px;
+}
+
+.page {
+  width: 794px;
+  height: 1123px;
+  box-sizing: border-box;
+  background-color: white;
+  margin: 20px auto;
+  padding: 90px 95px 0 95px;
+  position: relative;
+}
+
+.loose {
+  line-height: 45px;
+}
+
+.number {
+  position: absolute;
+  right: 95px;
+  bottom: 50px;
+  font-size: 15px;
+}
+
+
+h1 {
+  color: #002060;
+  font-size: 29px;
+  line-height: 47px;
+  margin: 0;
+}
+
+h2 {
+  color: #002060;
+  font-size: 21px;
+  text-decoration: underline;
+  margin: 0 0 24px 93px;
+}
+
+h3 {
+  color: #4472c4;
+  font-size: 19px;
+  font-weight: normal;
+  text-decoration: underline;
+  margin: 29px 0 11px 47px;
+}
+
+.no-indent {
+  margin-left: 0;
+}
+
+p {
+  text-align: justify;
+  margin-top: 0;
+  margin-bottom: 11px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 19px;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+
+.cover-top {
+  text-align: center;
+  line-height: 23px;
+}
+
+.cover-top p {
+  text-align: center;
+}
+
+.ministry {
+  font-size: 17px;
+}
+
+.logo {
+  width: 157px;
+}
+
+.title-box {
+  background-color: #bdd6ee;
+  height: 196px;
+  margin-top: 85px;
+  padding-top: 21px;
+}
+
+.title-box p {
+  text-align: center;
+}
+
+.title-box h1 {
+  text-align: center;
+}
+
+.project {
+  color: #4472c4;
+  font-size: 21px;
+}
+
+.members {
+  margin-top: 133px;
+  margin-left: 213px;
+  line-height: 33px;
+}
+
+
+.toc-title {
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+.toc {
+  line-height: 45px;
+}
+
+
+.figure {
+  text-align: center;
+  margin: 19px 0;
+}
+
+.circle-figure {
+  height: 337px;
+}
+
+.wide-figure {
+  width: 576px;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.caption {
+  text-align: center;
+  font-style: italic;
+  font-size: 15px;
+  line-height: 21px;
+}
+
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+
+table {
+  width: 100%;
+  font-size: 15px;
+  line-height: 17px;
+}
+
+caption {
+  font-size: 16px;
+  line-height: 21px;
+  margin-bottom: 10px;
+}
+
+th, td {
+  padding: 0 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #1f3864;
+  color: white;
+  font-weight: normal;
+}
+
+#table1 { height: 176px; }
+#table3 { height: 150px; }
+#table4 { height: 265px; font-size: 17px; }
+#table5 { height: 190px; font-size: 16px; }
+#table6 { font-size: 19px; line-height: 22px; }
+#table7 { height: 176px; font-size: 19px; line-height: 22px; }
+#table8 { height: 243px; font-size: 19px; line-height: 23px; }
+
+/* column width */
+.w10 { width: 11%; }
+.w15 { width: 15%; }
+.w20 { width: 21%; }
+.w25 { width: 25%; }
+.w30 { width: 28%; }
+.w40 { width: 39%; }
+.w45 { width: 45%; }
+.w50 { width: 50%; }
+
+
+pre, code {
+  font-family: Arial, sans-serif;
+}
+
+pre {
+  font-size: 16px;
+  line-height: 32px;
+}
+
+.formula {
+  text-align: center;
+  font-family: "Cambria Math", serif;
+}
+
+.after-code {
+  margin-top: 8px;
+}
+
+.after-table {
+  margin-top: 37px;
+}
+
+/* page 11 */
+.indent {
+  padding-left: 47px;
+}
+
+.trends {
+  padding-left: 66px;
+  line-height: 44px;
+}
+
+.refs {
+  font-size: 15px;
+  line-height: 37px;
+}
+
+/* page 12 */
+#conclusion {
+  padding-top: 123px;
+}
